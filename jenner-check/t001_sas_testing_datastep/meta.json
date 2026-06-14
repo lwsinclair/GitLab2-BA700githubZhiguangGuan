@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_sas_testing_datastep",
+  "source_file": "SAS_Testing.sas",
+  "source_blob_sha": "2ed2d17f75596dc6f19f1a226e97e3bc1e7506b9",
+  "source_commit": "843ee217af00ab9c7a8deccd3918ced82f2c2a46",
+  "tier": "real_data",
+  "notes": "The runnable DATA step from SAS_Testing.sas (a smoke test: 'Check that SAS can execute a simple step'). Taken verbatim from the upstream file, including its comment. The file's PROC SETINIT (a SAS-installation/license-inspection procedure) is omitted from the bundle because it inspects a local SAS install's license file and has no scope in a cloud SAS engine; it is not part of the data-step logic. No data substitution needed."
+}
